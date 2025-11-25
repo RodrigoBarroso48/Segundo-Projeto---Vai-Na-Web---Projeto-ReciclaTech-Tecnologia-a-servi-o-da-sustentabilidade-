@@ -1,1 +1,0 @@
-# Segundo-Projeto---Vai-Na-Web---Projeto-ReciclaTech-Tecnologia-a-servi-o-da-sustentabilidade-
